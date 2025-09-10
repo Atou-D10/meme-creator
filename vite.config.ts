@@ -7,4 +7,5 @@ export default defineConfig({
   plugins: [react(),
     tailwindcss(),
   ],
-})
+    base: "/meme-creator/", // 👈 ton repo GitHub
+});
